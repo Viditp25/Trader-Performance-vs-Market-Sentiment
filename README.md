@@ -1,7 +1,5 @@
 # Trader Performance vs Market Sentiment Analysis
 
-## Primetrade.ai – Data Science / Analytics Intern Assignment
-
 ### Overview
 
 This project analyzes the relationship between Bitcoin market sentiment (Fear & Greed Index) and trader behavior on Hyperliquid. The objective is to investigate whether market sentiment influences trader profitability, trading activity, and overall trading behavior, and to derive actionable trading strategies based on the analysis.
